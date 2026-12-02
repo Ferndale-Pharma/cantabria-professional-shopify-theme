@@ -43,7 +43,6 @@
         "text_BqBJKn",
         "buttons_i9wJi8"
       ],
-      "disabled": true,
       "name": "Image Banner v2",
       "settings": {
         "image": "shopify://shop_images/FERN-IMG-00243_CantabriaLabs_PharmAssets_RangeImage_2560x960px.jpg",
@@ -102,6 +101,7 @@
         "text_L8t3hV",
         "buttons_4iTiTd"
       ],
+      "disabled": true,
       "custom_css": [
         "p {color: #fff;}"
       ],

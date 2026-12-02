@@ -16,6 +16,7 @@
       "blocks": {
         "announcement_qG8tEi": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "BLACK FRIDAY PROFESSIONAL OFFERS ARE NOW LIVE - SAVE UP TO 50%!",
             "link": "shopify://collections/promotions"
