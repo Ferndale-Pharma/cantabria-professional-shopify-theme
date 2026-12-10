@@ -79,9 +79,15 @@
         },
         "text_L8t3hV": {
           "type": "text",
-          "disabled": true,
           "settings": {
-            "text": "Stock up on your skincare favourites with our exclusive Black Friday offers.&nbsp;",
+            "text": "<strong>Trade buy-in: 11 December – 22 January</strong>",
+            "text_style": "body"
+          }
+        },
+        "text_w9mzX6": {
+          "type": "text",
+          "settings": {
+            "text": "<strong>Customer promotion: 25 January – 5 February</strong>&nbsp;",
             "text_style": "body"
           }
         },
@@ -101,6 +107,7 @@
         "text_V9UYKx",
         "heading_8YhBPy",
         "text_L8t3hV",
+        "text_w9mzX6",
         "buttons_4iTiTd"
       ],
       "custom_css": [],
